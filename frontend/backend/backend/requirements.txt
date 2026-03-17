@@ -1,0 +1,29 @@
+# Nepal Constitution Chatbot — Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-dotenv==1.0.1
+python-multipart==0.0.20
+tf-keras
+
+# LangChain stack
+langchain==0.3.20
+langchain-community==0.3.19
+langchain-core==0.3.44
+langchain-google-genai==2.0.11
+langchain-huggingface==0.1.2
+langchain-text-splitters==0.3.6
+
+# Vector store
+chromadb==0.6.3
+
+# PDF loading
+pypdf==5.3.1
+
+# BM25 keyword search
+rank-bm25==0.2.2
+
+# Sentence embeddings
+sentence-transformers==3.4.1
+torch==2.6.0
